@@ -1,0 +1,12 @@
+services:
+  db:
+    # Should be available at: postgresql://postgres:password@localhost:15432/postgres
+    image: postgres:18
+    ports:
+      - "15432:5432"
+    volumes:
+      - db:/data
+    environment:
+      POSTGRES_PASSWORD: password
+volumes:
+  db:
